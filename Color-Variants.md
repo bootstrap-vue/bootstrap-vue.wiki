@@ -11,6 +11,9 @@
 ## Alert variants
 All the **base variants**
 
+## Badge variants
+All the **base variants**
+
 ## Button variants
 All the **base variants** plus:
 * `outline-<base variant>`
