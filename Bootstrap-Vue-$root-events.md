@@ -16,7 +16,7 @@ Examples:
 These events are typically $emitted with a `BvEvent` object as the first
  argument (but not always)
 
-## Listened by components
+## Listened to by components
 These events will typically trigger an action on some component, and can
 be `$emit`ted on `$root` by a user application.
 
@@ -27,5 +27,7 @@ Examples:
 - `bv::show::modal`
 - `bv::hide::modal`
 - `bv::toggle::collapse`
+- `bv::hide::popover`
+- `bv::hide::tooltp`
 
 
