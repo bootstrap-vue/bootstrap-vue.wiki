@@ -42,6 +42,7 @@ Examples:
 - `bv::toggle::collapse`
 - `bv::hide::popover`
 - `bv::hide::tooltp`
+- `bv::refresh::table`
 
 Typically these events take a single argument which is the ID of the
 target element. Although this may vary by component/purpose.
