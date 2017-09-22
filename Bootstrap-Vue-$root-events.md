@@ -25,7 +25,7 @@ These events are typically $emitted with a `BvEvent` object as the first
  argument (but not always)
 
 Usually the `::show` and `::hide` events are cancelable, by calling
-the `.preventDefaylt()` method on the event object.
+the `.preventDefault()` method on the event object.
 Most of the Bootstrap-Vue components will be migrating to the above 
 event format using the `BvEvent` object.
 
@@ -45,4 +45,5 @@ Examples:
 - `bv::refresh::table`
 
 Typically these events take a single argument which is the ID of the
-target element. Although this may vary by component/purpose.
+target element (or a reference to the component). Although this may
+vary by component/purpose.
