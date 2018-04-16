@@ -1,3 +1,5 @@
+### PLEASE SEE THE [DOCS](https://bootstrap-vue.js.org/docs) for updated version. Information here may be outdated!
+
 You'll need to configure the webpack style loader. Check out the plugin documentation here: https://github.com/webpack-contrib/style-loader.
 
 Also, here is the webpack 2 documentation of that: https://webpack.js.org/guides/asset-management/#loading-css
