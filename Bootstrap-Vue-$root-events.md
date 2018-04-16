@@ -1,3 +1,5 @@
+### PLEASE SEE THE [DOCS](https://bootstrap-vue.js.org/docs) for updated version. Information here may be outdated!
+
 Event naming scheme for $root emitted and listened events.
 
 ## Emitted by components
