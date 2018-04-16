@@ -1,3 +1,6 @@
+### PLEASE SEE THE [DOCS](https://bootstrap-vue.js.org/docs) for updated version. Information here may be outdated!
+
+
 ## Base variants:
 * `primary`
 * `secondary`
