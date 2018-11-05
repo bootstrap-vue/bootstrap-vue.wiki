@@ -1,14 +1,12 @@
-### PLEASE SEE THE [DOCS](https://bootstrap-vue.js.org/docs) for updated version. Information here may be outdated!
-
-Event naming scheme for $root emitted and listened events.
+# Event naming scheme for $root emitted and listened events.
 
 ## Emitted by components
 Components emit events to relay states to applications and other components.
 
-The event naming scheme is:
+The event naming scheme for components that emit $root events:
 `bv::<component>::<event>`
 
-Examples:
+Examples of such events:
 - `bv::modal::show`
 - `bv::modal::shown`
 - `bv::modal::hide`
