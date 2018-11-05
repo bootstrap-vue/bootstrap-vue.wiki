@@ -1,4 +1,5 @@
-## Welcome to the bootstrap-vue wiki!
+## Welcome to the Bootstrap-Vue wiki!
 
-Here you will find some common information that is requested by users, as
-well as information on naming conventions, etc.
+This section is mainly for code standards (i.e. Bootstrap-Vue internals, standards for event naming, etc)
+
+Refer to the [official docs](https://bootstrap-vue.js.org/) for user documentation.
