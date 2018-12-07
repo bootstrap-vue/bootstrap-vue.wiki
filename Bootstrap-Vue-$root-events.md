@@ -1,5 +1,7 @@
 # Event naming scheme for $root emitted and listened events.
 
+> Bootstrap-Vue programming style guide for events emitted on `$root`.
+
 ## Emitted by components
 Components emit events to relay states to applications and other components.
 
